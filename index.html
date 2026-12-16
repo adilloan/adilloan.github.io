@@ -4,185 +4,372 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Adil Loan | Data Analyst Portfolio</title>
-  <meta name="description" content="Data analytics portfolio featuring projects in SQL, Python, Excel, BigQuery and Tableau.">
+
+  <meta name="description" content="Adil Loan's Data Analyst portfolio featuring projects in SQL, Python, Excel, Google BigQuery and Tableau.">
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: Arial, sans-serif;
       background: #f5f7fb;
       color: #202938;
       line-height: 1.7;
     }
+
     header {
       background: #14243a;
       color: white;
       padding: 65px 20px;
       text-align: center;
     }
-    header h1 { font-size: 38px; margin-bottom: 8px; }
-    header p { color: #d5deeb; font-size: 17px; }
-    nav { margin-top: 22px; }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #d5deeb;
+      font-size: 17px;
+    }
+
+    nav {
+      margin-top: 22px;
+    }
+
     nav a {
       color: white;
       text-decoration: none;
       margin: 0 12px;
       font-size: 14px;
     }
-    main { max-width: 950px; margin: auto; padding: 35px 20px; }
-    section { margin-bottom: 38px; }
+
+    nav a:hover {
+      color: #7dc4ff;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin-bottom: 42px;
+      scroll-margin-top: 20px;
+    }
+
     h2 {
       color: #14243a;
-      margin-bottom: 15px;
-      font-size: 25px;
+      margin-bottom: 18px;
+      font-size: 26px;
+      border-bottom: 2px solid #dce4ef;
+      padding-bottom: 8px;
     }
+
     .skills span {
       display: inline-block;
       background: #e3eaf4;
       color: #203b60;
-      padding: 7px 13px;
+      padding: 8px 14px;
       border-radius: 5px;
       margin: 5px;
       font-size: 14px;
     }
+
     .project {
       background: white;
-      padding: 22px;
+      padding: 24px;
       border-radius: 9px;
-      margin-bottom: 18px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
     }
-    .project h3 { margin-bottom: 8px; color: #203b60; }
-    a { color: #1769aa; }
-    .project a { display: inline-block; margin: 12px 15px 0 0; }
+
+    .project h3 {
+      margin-bottom: 10px;
+      color: #203b60;
+      font-size: 20px;
+    }
+
+    .project a {
+      display: inline-block;
+      margin: 12px 15px 0 0;
+      text-decoration: none;
+      font-weight: bold;
+      color: #1769aa;
+    }
+
+    .project a:hover,
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    #contact p {
+      margin-bottom: 10px;
+    }
+
+    #contact a {
+      color: #1769aa;
+      text-decoration: none;
+    }
+
     footer {
       text-align: center;
       padding: 25px;
       background: #14243a;
       color: white;
+      font-size: 14px;
     }
+
     @media (max-width: 600px) {
-      header h1 { font-size: 30px; }
-      nav a { display: inline-block; margin: 5px 8px; }
+      header h1 {
+        font-size: 30px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px 8px;
+      }
+
+      .project {
+        padding: 18px;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<header>
-  <h1>Adil Loan</h1>
-  <p>Entry-Level Data Analyst | SQL | Python | Excel | Tableau</p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <!-- HEADER -->
 
-<main>
-  <section id="about">
-    <h2>About Me</h2>
+  <header>
+    <h1>Adil Loan</h1>
+
     <p>
-      I am an aspiring Data Analyst with a background in Mathematics
-      and a passion for turning raw data into meaningful insights.
-      I have completed the Google Data Analytics Professional
-      Certificate and developed practical experience through
-      projects involving data cleaning, exploratory analysis,
-      visualization and business insights.
+      Entry-Level Data Analyst |
+      SQL | Python | Excel | Tableau
     </p>
-  </section>
 
-<section id="education">
-  <h2>Education & Certification</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-  <div class="project">
-    <h3>Bachelor of Science (B.Sc.) in Mathematics</h3>
-    <p>Maharaja Suhel Dev State University</p>
-    <p>CGPA: 8.3</p>
-  </div>
+  <main>
 
-  <div class="project">
-    <h3>Google Data Analytics Professional Certificate</h3>
-    <p>Google — Coursera</p>
-    <p>Completed all 9 courses of the professional certificate.</p>
-    <a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank">Certificate Program</a>
-  </div>
-</section>
+    <!-- ABOUT -->
 
-  <section id="skills">
-    
-<section id="education">
-  <h2>Education</h2>
+    <section id="about">
+      <h2>About Me</h2>
 
-  <div class="project">
-    <h3>Bachelor of Science (B.Sc.) in Mathematics</h3>
-    <p>Maharaja Suhel Dev State University</p>
-    <p>CGPA: 7.2</p>
-  </div>
-
-  <div class="project">
-    <h3>Google Data Analytics Professional Certificate</h3>
-    <p>Google — Coursera</p>
-    <p>Successfully completed all 9 courses.</p>
-  </div>
-</section>
-
-
-
-  <section id="projects">
-    <h2>Featured Projects</h2>
-
-    <div class="project">
-      <h3>Cyclistic Bike-Share Analysis</h3>
       <p>
-        Analyzed over 6.16 million bike-share ride records using
-        Python and Tableau to identify differences in usage
-        patterns between casual riders and annual members.
-        Developed insights and business recommendations.
+        I am an aspiring Data Analyst with a background in
+        Mathematics and a passion for turning raw data into
+        meaningful insights that support better business decisions.
+
+        I have completed the Google Data Analytics Professional
+        Certificate and developed practical skills through
+        hands-on projects involving data cleaning, exploratory
+        data analysis, visualization and business insights.
+
+        I am continuously improving my analytical and technical
+        skills while seeking opportunities to contribute to
+        data-driven business decisions.
       </p>
-      <a href="https://github.com/adilloan/cyclistic-bike-share-analysis" target="_blank">GitHub Repository</a>
-      <a href="https://www.kaggle.com/code/adilloan/cyclistic-bike-share-analysis-python-tableau" target="_blank">Kaggle Notebook</a>
-      <a href="https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview" target="_blank">Tableau Dashboard</a>
-    </div>
+    </section>
 
-    <div class="project">
-      <h3>Superstore Sales Analysis</h3>
+    <!-- EDUCATION AND CERTIFICATION -->
+
+    <section id="education">
+      <h2>Education & Certification</h2>
+
+      <div class="project">
+        <h3>Bachelor of Science (B.Sc.) in Mathematics</h3>
+
+        <p>Maharaja Suhel Dev State University</p>
+
+        <p>CGPA: 8.3</p>
+      </div>
+
+      <div class="project">
+        <h3>Google Data Analytics Professional Certificate</h3>
+
+        <p>Google — Coursera</p>
+
+        <p>
+          Successfully completed all 9 courses of the
+          Google Data Analytics Professional Certificate.
+        </p>
+
+        <a
+          href="https://www.coursera.org/professional-certificates/google-data-analytics"
+          target="_blank"
+          rel="noopener noreferrer">
+          View Certificate Program
+        </a>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+
+      <div class="skills">
+        <span>SQL</span>
+        <span>Google BigQuery</span>
+        <span>Python</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+        <span>Microsoft Excel</span>
+        <span>Google Sheets</span>
+        <span>Tableau</span>
+        <span>Data Cleaning</span>
+        <span>Exploratory Data Analysis</span>
+        <span>Data Visualization</span>
+        <span>Basic Statistics</span>
+        <span>Business Intelligence</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <!-- CYCLISTIC PROJECT -->
+
+      <div class="project">
+        <h3>Cyclistic Bike-Share Analysis</h3>
+
+        <p>
+          Analyzed over 6.16 million bike-share ride records
+          using Python and Tableau to identify differences
+          in usage patterns between casual riders and annual
+          members. Performed data preparation, exploratory
+          analysis and visualization to develop business
+          insights and recommendations.
+        </p>
+
+        <a
+          href="https://github.com/adilloan/cyclistic-bike-share-analysis"
+          target="_blank"
+          rel="noopener noreferrer">
+          GitHub Repository
+        </a>
+
+        <a
+          href="https://www.kaggle.com/code/adilloan/cyclistic-bike-share-analysis-python-tableau"
+          target="_blank"
+          rel="noopener noreferrer">
+          Kaggle Notebook
+        </a>
+
+        <a
+          href="https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview"
+          target="_blank"
+          rel="noopener noreferrer">
+          Tableau Dashboard
+        </a>
+      </div>
+
+      <!-- SUPERSTORE PROJECT -->
+
+      <div class="project">
+        <h3>Superstore Sales Analysis</h3>
+
+        <p>
+          Explored retail sales data using SQL, Google Sheets
+          and Tableau to examine sales performance,
+          profitability and business trends, supporting
+          data-driven business insights.
+        </p>
+
+        <a
+          href="https://github.com/adilloan/Retail-Sales-Analysis-BigQuery-Sheets"
+          target="_blank"
+          rel="noopener noreferrer">
+          GitHub Repository
+        </a>
+
+        <a
+          href="https://www.kaggle.com/code/adilloan/superstore-sales-analysis-sql-business-insight"
+          target="_blank"
+          rel="noopener noreferrer">
+          Kaggle Notebook
+        </a>
+
+        <a
+          href="https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1"
+          target="_blank"
+          rel="noopener noreferrer">
+          Tableau Dashboard
+        </a>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+      <h2>Connect With Me</h2>
+
       <p>
-        Explored retail sales data using SQL and Google Sheets
-        to examine sales performance, profitability and business
-        trends, supporting data-driven business insights.
+        I am open to entry-level Data Analyst opportunities
+        and professional connections.
       </p>
-      <a href="https://github.com/adilloan/Retail-Sales-Analysis-BigQuery-Sheets" target="_blank">GitHub Repository</a>
-      <a href="https://www.kaggle.com/code/adilloan/superstore-sales-analysis-sql-business-insight" target="_blank">Kaggle Notebook</a>
-      <a href="https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1" target="_blank">Tableau Dashboard</a>
-    </div>
-  </section>
 
-  <section id="contact">
-    <h2>Connect With Me</h2>
-    <p>
-      I am open to entry-level Data Analyst opportunities and
-      professional connections.
-    </p>
-    <p>
-      LinkedIn:
-      <a href="https://www.linkedin.com/in/adil-loan" target="_blank">View My Profile</a>
-    </p>
-    <p>
-      GitHub:
-      <a href="https://github.com/adilloan" target="_blank">View My GitHub</a>
       <p>
-      Email:
-      <a href="mailto:adilloan123@gmail.com">adilloan123@gmail.com</a>
-</p>
-    </p>
-  </section>
-</main>
+        <strong>LinkedIn:</strong>
+        <a
+          href="https://www.linkedin.com/in/adil-loan"
+          target="_blank"
+          rel="noopener noreferrer">
+          View My Profile
+        </a>
+      </p>
 
-<footer>
-  <p>© 2026 Adil Loan | Data Analytics Portfolio</p>
-</footer>
+      <p>
+        <strong>GitHub:</strong>
+        <a
+          href="https://github.com/adilloan"
+          target="_blank"
+          rel="noopener noreferrer">
+          View My GitHub
+        </a>
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:adilloan123@gmail.com">
+          adilloan123@gmail.com
+        </a>
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>© 2026 Adil Loan | Data Analytics Portfolio</p>
+  </footer>
 
 </body>
 </html>
